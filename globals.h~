@@ -1,0 +1,23 @@
+#ifndef OF_SETUP
+#define OF_SETUP
+
+#include "TChain.h"
+#include "TTree.h"
+#include "TCut.h"
+#include "TMath.h"
+#include "TCanvas.h"
+#include "RooRealVar.h"
+#include "RooArgSet.h"
+#include "RooDataSet.h"
+#include "RooFormulaVar.h"
+#include "RooWorkspace.h"
+#include "RooFit.h"
+#include "TH1.h"
+#include "TAxis.h"
+#include "TROOT.h"
+#include "Math/Integrator.h"
+#include "Math/IntegratorOptions.h"
+#include "Math/Functor.h"
+
+
+TChain* chain_data = new TChain();
